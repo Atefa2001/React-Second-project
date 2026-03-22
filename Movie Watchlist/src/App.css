@@ -1,0 +1,128 @@
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*  Background */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e0dede;
+  color: #faf7f7;
+}
+
+/* Container */
+.container {
+  max-width: 800px;
+  margin: 20px auto;
+  background: #1b1b1b;
+  padding: 60px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(225, 223, 223, 0.2);
+}
+
+/*  Title */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #eee;
+}
+
+/*  Form */
+form {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 40px;
+  margin-top: 40px;
+}
+
+input, select {
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #bcbbbb;
+  flex: 1;
+  transition: 0.3s;
+}
+
+input:focus, select:focus {
+  border-color: #26398a;
+  outline: none;
+}
+
+/*  Buttons */
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #667eea;
+  color: white;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #0d1dae;
+}
+
+/*  Filter Buttons */
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.filter-buttons button {
+  background: #eee;
+  color: #333;
+}
+
+.filter-buttons button.active {
+  background: #2a2b2d;
+  color: #fff;
+}
+
+/*  Movie Card */
+.movie-card {
+  background: #e0dede;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.movie-card:hover {
+  transform: scale(1.02);
+}
+
+/* 📌 Status */
+.status {
+  font-weight: bold;
+}
+
+.watched {
+  color: green;
+}
+
+.unwatched {
+  color: red;
+}
+
+/*  Summary */
+.summary {
+  background: #7c84a1;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+/*  Empty */
+.empty {
+  text-align: center;
+  margin-top: 20px;
+  color: #888;
+}
